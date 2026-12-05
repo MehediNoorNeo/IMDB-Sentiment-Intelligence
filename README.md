@@ -2,6 +2,8 @@
 
 A production-quality NLP analytics and sentiment classification dashboard built with **Streamlit**, **PyTorch**, and **Scikit-learn** around a trained Recurrent Neural Network (RNN) on the 50,000-review IMDB movie dataset.
 
+**Live Streamlit App:** [https://mehedinoorneo-imdb-sentiment-intelligence-app-4l4k5r.streamlit.app/](https://mehedinoorneo-imdb-sentiment-intelligence-app-4l4k5r.streamlit.app/)
+
 ---
 
 ## Project Overview
