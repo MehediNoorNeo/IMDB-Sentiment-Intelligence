@@ -1,0 +1,32 @@
+# Python & Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.Python
+build/
+dist/
+
+# Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+
+# Streamlit Secrets & Local Cache
+.streamlit/secrets.toml
+
+# Large Raw Dataset (66 MB IMDB CSV; keep sample batch CSV tracked)
+IMDB Dataset.csv
+data/*.csv
+!data/sample_reviews.csv
+
+# Logs, Tests & OS Files
+*.log
+.pytest_cache/
+.mypy_cache/
+.DS_Store
+Thumbs.db
